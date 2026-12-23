@@ -2,6 +2,7 @@ export type Program = {
   slug: string;
   name: string;
   seed: number;
+  src: string;
   summary: string;
   description: string;
   impact: string;
@@ -9,67 +10,44 @@ export type Program = {
 
 export const programs: Program[] = [
   {
-    slug: "education",
-    name: "Education",
+    slug: "food-medical-supplies",
+    name: "Food & Medical Supplies",
     seed: 0,
-    summary: "Tuition, supplies, and mentorship to keep girls learning.",
+    src: "/images/beneficiary-3.jpg",
+    summary: "Nutritious meals, medicines and health essentials for girls and families.",
     description:
-      "We cover school fees, uniforms, books and transportation for girls at risk of dropping out, paired with after-school tutoring and mentorship circles led by women role models.",
-    impact: "3,200+ girls kept in school since 2018.",
-  },
-  {
-    slug: "healthcare",
-    name: "Healthcare",
-    seed: 1,
-    summary: "Medical checkups, nutrition, and reproductive health education.",
-    description:
-      "Mobile health clinics and partnerships with local hospitals give girls access to checkups, vaccinations, nutrition support and confidential reproductive health education.",
-    impact: "18 health outreach clinics run each year.",
-  },
-  {
-    slug: "protection-services",
-    name: "Protection Services",
-    seed: 2,
-    summary: "Safe shelter, counseling, and rescue response for girls at risk.",
-    description:
-      "Our protection team responds to reports of abuse, trafficking and child marriage, offering emergency shelter, trauma counseling and legal advocacy in partnership with local authorities.",
-    impact: "640 girls placed in safe care since inception.",
-  },
-  {
-    slug: "economic-empowerment",
-    name: "Economic Empowerment",
-    seed: 3,
-    summary: "Vocational training and micro-grants for young women.",
-    description:
-      "Older girls and young mothers learn tailoring, digital skills and small business management, then receive seed grants and ongoing coaching to launch sustainable income.",
-    impact: "410 women-led micro-businesses launched.",
-  },
-  {
-    slug: "mentorship",
-    name: "Mentorship Programs",
-    seed: 4,
-    summary: "One-on-one guidance from trained women mentors.",
-    description:
-      "Every girl in our care is paired with a trained mentor who meets with her regularly, tracks her progress, and helps her navigate school, family and personal challenges.",
-    impact: "900+ active mentor-mentee pairs.",
-  },
-  {
-    slug: "daily-essentials",
-    name: "Daily Essentials Support",
-    seed: 0,
-    summary: "Food, hygiene kits, and clothing for families in crisis.",
-    description:
-      "We distribute monthly food packages, sanitary kits and clothing to families who cannot otherwise meet a girl's basic needs, reducing the pressure that leads to early dropout or marriage.",
-    impact: "5,000+ hygiene kits distributed annually.",
+      "We distribute monthly food packages, hygiene kits and essential medicines, and run mobile health outreach so that no girl misses school or care because her family cannot afford the basics.",
+    impact: "5,000+ food and hygiene packages delivered each year.",
   },
   {
     slug: "clean-water-sanitation",
     name: "Clean Water & Sanitation",
     seed: 1,
-    summary: "Safe water access and sanitation facilities in schools.",
+    src: "/images/story-background.jpg",
+    summary: "Safe water points and private sanitation facilities in schools and communities.",
     description:
-      "We build and maintain clean water points and private sanitation facilities in partner schools, removing a major barrier that keeps girls home during menstruation.",
-    impact: "22 schools equipped with water & sanitation facilities.",
+      "We build and maintain clean water points and private sanitation facilities in partner schools and villages, removing a major barrier that keeps girls home and exposes families to preventable illness.",
+    impact: "22 schools and communities equipped with safe water.",
+  },
+  {
+    slug: "educational-support-scholarships",
+    name: "Educational Support & Scholarships",
+    seed: 2,
+    src: "/images/beneficiary-2.jpg",
+    summary: "School fees, supplies and scholarships that keep girls learning.",
+    description:
+      "We cover tuition, uniforms, books and transport for girls at risk of dropping out, and award scholarships to high-achieving girls who want to continue to secondary school and beyond.",
+    impact: "3,200+ girls kept in school since 2018.",
+  },
+  {
+    slug: "disaster-relief",
+    name: "Disaster Relief",
+    seed: 3,
+    src: "/images/beneficiary-1.jpg",
+    summary: "Emergency shelter, food and protection when crisis strikes.",
+    description:
+      "When floods, conflict or other emergencies displace families, our response teams deliver emergency shelter, food, clean water and child-protection support, with special attention to the safety of girls.",
+    impact: "Rapid response to every emergency in our partner communities.",
   },
 ];
 
@@ -93,7 +71,7 @@ export const stories: Story[] = [
       "I used to think school wasn't for girls like me. Now I'm top of my class and I want to become a doctor.",
     summary:
       "Amara was withdrawn from school to help support her family. Through our Education program, she returned to class and has not missed a term since.",
-    program: "Education",
+    program: "Educational Support & Scholarships",
   },
   {
     slug: "blessing",
@@ -101,10 +79,10 @@ export const stories: Story[] = [
     seed: 3,
     src: "/images/beneficiary-2.jpg",
     quote:
-      "The grant I received let me open my own tailoring shop. I now train two other girls in my community.",
+      "The food and medicine our family received meant I never had to choose between eating and going to school.",
     summary:
-      "After completing vocational training, Blessing received a micro-grant through our Economic Empowerment program and now employs two apprentices.",
-    program: "Economic Empowerment",
+      "Blessing's family received monthly food and medical support through our Food & Medical Supplies program, which kept her healthy and in class.",
+    program: "Food & Medical Supplies",
   },
   {
     slug: "faith",
@@ -112,10 +90,10 @@ export const stories: Story[] = [
     seed: 0,
     src: "/images/beneficiary-3.jpg",
     quote:
-      "My mentor believed in me before I believed in myself. She still calls to check on my grades.",
+      "The scholarship told me someone believed in me before I believed in myself.",
     summary:
-      "Faith was matched with a mentor through our Mentorship program after struggling academically. She has since improved two grade levels.",
-    program: "Mentorship",
+      "Faith received tutoring and a scholarship through our Educational Support program after struggling academically. She has since improved two grade levels.",
+    program: "Educational Support & Scholarships",
   },
   {
     slug: "community-well",
