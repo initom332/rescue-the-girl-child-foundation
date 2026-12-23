@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     template: "%s | Rescue The Girl Child Foundation",
   },
   description:
-    "Rescue The Girl Child Foundation protects, educates, and empowers vulnerable girls through education, healthcare, protection services and economic empowerment programs.",
+    "Rescue The Girl Child Foundation protects, educates, and empowers vulnerable girls through food and medical supplies, clean water and sanitation, educational support and scholarships, and disaster relief.",
 };
 
 export default function RootLayout({
