@@ -22,14 +22,14 @@ const values = [
 const timeline = [
   { year: "2016", title: "A conversation that started it all", text: "Our founder met three girls pulled from school to be married. The Foundation was registered later that year." },
   { year: "2018", title: "First education program launched", text: "120 girls received tuition support and school supplies in our pilot community." },
-  { year: "2020", title: "Protection Services established", text: "We opened our first safe shelter and began working with local authorities on rescue response." },
-  { year: "2022", title: "Economic Empowerment expands", text: "Vocational training and micro-grants launched for young women aging out of our care." },
-  { year: "2025", title: "58 communities and counting", text: "Our seven programs now operate across 58 communities, supporting thousands of girls each year." },
+  { year: "2020", title: "Disaster Relief response launched", text: "We formed our first emergency response team, delivering shelter, food and child-protection support when crisis strikes." },
+  { year: "2022", title: "Clean Water & Sanitation expands", text: "New water points and private sanitation facilities reached more partner schools and villages." },
+  { year: "2025", title: "58 communities and counting", text: "Our programs now operate across 58 communities, supporting thousands of girls each year." },
 ];
 
 const highlights = [
   { label: "Registered non-profit", value: "Since 2016" },
-  { label: "Programs delivered", value: "7 core areas" },
+  { label: "Programs delivered", value: "4 core programs" },
   { label: "Communities reached", value: "58" },
   { label: "Local staff & volunteers", value: "140+" },
 ];
@@ -52,9 +52,9 @@ export default function AboutPage() {
               foundation supporting thousands.
             </p>
             <p className="text-ink/70 leading-relaxed">
-              Today we run seven interconnected programs — education,
-              healthcare, protection, economic empowerment, mentorship, daily
-              essentials, and clean water — because a girl's wellbeing
+              Today we run four focused programs — food and medical
+              supplies, clean water and sanitation, educational support and
+              scholarships, and disaster relief — because a girl's wellbeing
               cannot be addressed in isolation.
             </p>
           </div>
