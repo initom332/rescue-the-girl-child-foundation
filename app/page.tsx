@@ -33,8 +33,9 @@ export default function HomePage() {
             </p>
             <p className="text-ink/70 leading-relaxed mb-8">
               Since our founding, we've supported thousands of girls through
-              education, healthcare, protection services and economic
-              empowerment — giving them the tools to choose their own future.
+              food and medical supplies, clean water and sanitation, educational
+              support and disaster relief — giving them the tools to choose
+              their own future.
             </p>
             <div className="flex flex-wrap gap-4">
               <Link href="/about" className="btn btn-outline">
@@ -56,7 +57,7 @@ export default function HomePage() {
         <SectionHeading
           eyebrow="What We Do"
           title="Featured Programs"
-          description="Seven interconnected programs work together to protect and empower every girl in our care."
+          description="Four focused programs work together to protect and empower every girl in our care."
         />
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {featuredPrograms.map((p) => (
@@ -65,7 +66,7 @@ export default function HomePage() {
               href={`/programs#${p.slug}`}
               className="card overflow-hidden group"
             >
-              <Visual seed={p.seed} label={p.name} ratio="aspect-[4/3]" className="rounded-none" />
+              <Photo src={p.src} alt={p.name} ratio="aspect-[4/3]" className="rounded-none" objectPosition="center 25%" />
               <div className="p-5">
                 <h3 className="font-display text-lg font-semibold text-ink mb-2 group-hover:text-accent transition-colors">
                   {p.name}
