@@ -25,7 +25,7 @@ export default function ContactPage() {
 
       <div className="grid lg:grid-cols-2 gap-12">
         <div className="space-y-6">
-          <div className="card p-6 flex items-center justify-between gap-4">
+          <div className="card p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
             <div>
               <p className="eyebrow mb-1">WhatsApp</p>
               <p className="font-display text-lg text-ink">{siteConfig.whatsappNumber}</p>
@@ -33,7 +33,7 @@ export default function ContactPage() {
             <WhatsAppCTA label="Chat Now" className="!py-2.5 !px-5 text-sm" />
           </div>
 
-          <div className="card p-6 flex items-center justify-between gap-4">
+          <div className="card p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
             <div>
               <p className="eyebrow mb-1">Phone</p>
               <p className="font-display text-lg text-ink">{siteConfig.phone}</p>
@@ -43,7 +43,7 @@ export default function ContactPage() {
             </a>
           </div>
 
-          <div className="card p-6 flex items-center justify-between gap-4">
+          <div className="card p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
             <div>
               <p className="eyebrow mb-1">Email</p>
               <p className="font-display text-lg text-ink">{siteConfig.email}</p>
