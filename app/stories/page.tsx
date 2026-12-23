@@ -51,11 +51,11 @@ export default function StoriesPage() {
         <SectionHeading
           eyebrow="Beneficiary Stories"
           title="Educational Support Stories"
-          description="How our Education and Mentorship programs are changing the trajectory of girls' lives."
+          description="How educational support and scholarships are changing the trajectory of girls' lives."
         />
         <div className="grid md:grid-cols-2 gap-8">
           {stories
-            .filter((s) => s.program === "Education" || s.program === "Mentorship")
+            .filter((s) => s.program === "Educational Support & Scholarships")
             .map((s) => (
               <div key={s.slug} className="card overflow-hidden flex flex-col sm:flex-row">
                 {s.src ? (
