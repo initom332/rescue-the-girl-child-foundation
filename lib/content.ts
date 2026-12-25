@@ -19,7 +19,7 @@ export const programs: Program[] = [
     summary: "Nutritious meals, medicines and health essentials for girls and families.",
     description:
       "We distribute monthly food packages, hygiene kits and essential medicines, and run mobile health outreach so that no girl misses school or care because her family cannot afford the basics.",
-    impact: "5,000+ food and hygiene packages delivered each year.",
+    impact: "1420+ food and hygiene packages delivered each year.",
   },
   {
     slug: "clean-water-sanitation",
@@ -29,7 +29,7 @@ export const programs: Program[] = [
     summary: "Safe water points and private sanitation facilities in schools and communities.",
     description:
       "We build and maintain clean water points and private sanitation facilities in partner schools and villages, removing a major barrier that keeps girls home and exposes families to preventable illness.",
-    impact: "22 schools and communities equipped with safe water.",
+    impact: "12 schools and communities equipped with safe water.",
   },
   {
     slug: "educational-support-scholarships",
@@ -39,7 +39,7 @@ export const programs: Program[] = [
     summary: "School fees, supplies and scholarships that keep girls learning.",
     description:
       "We cover tuition, uniforms, books and transport for girls at risk of dropping out, and award scholarships to high-achieving girls who want to continue to secondary school and beyond.",
-    impact: "124+ girls kept in school since 2018.",
+    impact: "27+ girls kept in school since 2018.",
   },
   {
     slug: "disaster-relief",
@@ -127,7 +127,7 @@ export const events: EventItem[] = [
     date: "September 12, 2026",
     location: "Dadin Kowa Community Hall, Jos",
     description:
-      "Join us as we distribute school supplies and uniforms to 500 girls ahead of the new academic term.",
+      "Join us as we distribute school supplies and uniforms to 107 girls ahead of the new academic term.",
     type: "upcoming",
   },
   {
@@ -157,7 +157,7 @@ export const events: EventItem[] = [
     date: "December 2025",
     location: "Foundation Headquarters",
     description:
-      "We celebrated 180 girls who completed a full year of one-on-one mentorship.",
+      "We celebrated 18 girls who completed a full year of one-on-one mentorship.",
     type: "past",
   },
   {
