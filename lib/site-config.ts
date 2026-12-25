@@ -1,5 +1,7 @@
 export const siteConfig = {
   name: "Rescue The Girl Child Foundation",
+  // Home page hero layout: "glass" (full photo + frosted text card) or "split" (text left, photos right)
+  heroStyle: "glass" as "glass" | "split",
   tagline: "Save Her Today. Empower Her for Tomorrow.",
   whatsappNumber: "0803 378 5739",
   whatsappLink: "https://wa.me/2348033785739",
