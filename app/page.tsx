@@ -8,6 +8,7 @@ import { DonateCTA, ContactCTA, BigCTASection } from "@/components/CTARow";
 import { programs, stories, events } from "@/lib/content";
 import { IMAGES } from "@/lib/images";
 import { getGalleryPreview } from "@/lib/gallery";
+import { getHeroSlides } from "@/lib/hero";
 
 export default function HomePage() {
   const featuredPrograms = programs.slice(0, 4);
@@ -17,7 +18,7 @@ export default function HomePage() {
 
   return (
     <>
-      <HeroSlider />
+      <HeroSlider slides={getHeroSlides()} />
 
       {/* Introduction */}
       <Section>
