@@ -7,12 +7,8 @@
 export const IMAGES = {
   logo: "/images/brand/logo.png",
 
-  // Hero slider on the home page (rotates in this order)
-  hero: [
-    "/images/backgrounds/hero/slide-1.jpg",
-    "/images/backgrounds/hero/slide-2.jpg",
-    "/images/backgrounds/hero/slide-3.jpg",
-  ],
+  // Hero slider: not listed here. Every image in
+  // public/images/backgrounds/hero/ is used automatically (see lib/hero.ts).
 
   // Large section backgrounds
   aboutStory: "/images/backgrounds/sections/about-story.jpg",
