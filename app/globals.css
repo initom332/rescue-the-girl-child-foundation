@@ -1,0 +1,141 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Day  — warm, sunlit, minimal: ivory canvas, terracotta accent, muted gold.
+  Night — a genuinely different palette, not an inverted overlay:
+  near-black canvas, warm amber glow as the primary accent, muted teal
+  as the secondary — like sunlight giving way to lamplight.
+*/
+
+:root {
+  --canvas: 250 246 240;   /* #FAF6F0 warm ivory */
+  --surface: 255 255 255;  /* #FFFFFF */
+  --ink: 23 38 34;         /* #17262A deep charcoal-teal */
+  --accent: 189 80 46;     /* #BD502E terracotta */
+  --accent2: 175 128 42;   /* #AF802A muted gold */
+  --line: 23 38 34;        /* used with opacity */
+}
+
+.dark {
+  --canvas: 13 19 17;      /* #0D1311 near-black, green undertone */
+  --surface: 21 30 27;     /* #151E1B */
+  --ink: 240 233 221;      /* #F0E9DD moonlit cream */
+  --accent: 224 156 61;    /* #E09C3D amber glow */
+  --accent2: 111 148 148;  /* #6F9494 muted teal */
+  --line: 240 233 221;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: light;
+}
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  background: rgb(var(--canvas));
+  color: rgb(var(--ink));
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Fraunces", serif;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+}
+h1.font-semibold, h2.font-semibold, h3.font-semibold { font-weight: 500; }
+
+.eyebrow {
+  font-family: "Karla", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: rgb(var(--accent));
+}
+
+.wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+a:focus-visible, button:focus-visible {
+  outline: 3px solid rgb(var(--accent));
+  outline-offset: 3px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  font-size: 0.92rem;
+  letter-spacing: 0.01em;
+  padding: 0.8rem 1.5rem;
+  border-radius: 999px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  white-space: nowrap;
+}
+.btn:hover { transform: translateY(-1px); }
+
+.btn-primary {
+  background: rgb(var(--accent));
+  color: rgb(var(--canvas));
+}
+.dark .btn-primary { color: rgb(13 19 17); }
+.btn-primary:hover { filter: brightness(0.92); }
+
+.btn-outline {
+  background: transparent;
+  color: rgb(var(--ink));
+  border: 1px solid rgb(var(--line) / 0.25);
+}
+.btn-outline:hover { border-color: rgb(var(--ink)); }
+
+.btn-light {
+  background: rgb(var(--surface));
+  color: rgb(var(--ink));
+}
+.btn-light:hover { background: rgb(var(--accent2) / 0.25); }
+
+.card {
+  background: rgb(var(--surface));
+  border-radius: 1rem;
+  border: 1px solid rgb(var(--line) / 0.08);
+}
+
+/* ---- Smooth loading & mobile polish ---- */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+img, svg, video { max-width: 100%; }
+.wrap { padding-left: 1.25rem; padding-right: 1.25rem; }
+@media (min-width: 640px) { .wrap { padding-left: 1.5rem; padding-right: 1.5rem; } }
+.btn { min-height: 44px; }
+@media (max-width: 480px) {
+  .btn { white-space: normal; text-align: center; }
+}
+
+@keyframes page-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+.page-in { animation: page-in 0.45s ease both; }
+
+@keyframes bar-slide {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(250%); }
+}
