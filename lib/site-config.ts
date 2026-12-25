@@ -1,0 +1,28 @@
+export const siteConfig = {
+  name: "Rescue The Girl Child Foundation",
+  tagline: "Save Her Today. Empower Her for Tomorrow.",
+  whatsappNumber: "0803 378 5739",
+  whatsappLink: "https://wa.me/2348033785739",
+  phone: "0803 378 5739", // shown on the site
+  phoneTel: "+2348033785739", // used for tap-to-call links
+  email: "hello@rescuethegirlchild.org",
+  donateEmail: "give@rescuethegirlchild.org",
+  address: "New Abuja, behind Precious Academy, Dadin Kowa, Jos, Plateau State",
+  mapsQuery: "Precious+Academy+Dadin+Kowa+Jos+Plateau+State+Nigeria",
+  social: {
+    instagram: "https://instagram.com/rescuethegirlchild",
+    facebook: "https://facebook.com/rescuethegirlchild",
+    twitter: "https://twitter.com/rescuegirlchild",
+    linkedin: "https://linkedin.com/company/rescuethegirlchild",
+  },
+};
+
+export function whatsappLink(message: string) {
+  const base = siteConfig.whatsappLink;
+  return `${base}?text=${encodeURIComponent(message)}`;
+}
+
+export function mailtoLink(subject: string, body?: string) {
+  const params = new URLSearchParams({ subject, ...(body ? { body } : {}) });
+  return `mailto:${siteConfig.email}?${params.toString()}`;
+}
