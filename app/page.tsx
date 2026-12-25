@@ -95,10 +95,10 @@ export default function HomePage() {
           onDark
         />
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-          <StatCounter value={3200} suffix="+" label="Girls In School" onDark />
-          <StatCounter value={640} label="Girls In Safe Care" onDark />
-          <StatCounter value={410} label="Micro-Businesses Launched" onDark />
-          <StatCounter value={58} label="Communities Reached" onDark />
+          <StatCounter value={175} suffix="+" label="Girls In School" onDark />
+          <StatCounter value={48} label="Girls In Safe Care" onDark />
+          <StatCounter value={41} label="Micro-Businesses Launched" onDark />
+          <StatCounter value={17} label="Communities Reached" onDark />
         </div>
         <div className="text-center mt-10">
           <Link href="/impact" className="btn btn-light">
