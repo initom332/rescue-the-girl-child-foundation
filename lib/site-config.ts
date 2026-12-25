@@ -6,10 +6,10 @@ export const siteConfig = {
   whatsappNumber: "0803 378 5739",
   whatsappLink: "https://wa.me/2348033785739",
   phone: "0803 378 5739", // shown on the site
-  phoneTel: "+2348033785739", // used for tap-to-call links
+  phone 2: "0803 391 3142", // used for tap-to-call links
   email: "hello@rescuethegirlchild.org",
   donateEmail: "give@rescuethegirlchild.org",
-  address: "New Abuja, behind Precious Academy, Dadin Kowa, Jos, Plateau State",
+  address: "Precious Academy,New Abuja, Dadin Kowa, Jos, Plateau State",
   mapsQuery: "Precious+Academy+Dadin+Kowa+Jos+Plateau+State+Nigeria",
   social: {
     instagram: "https://instagram.com/rescuethegirlchild",
