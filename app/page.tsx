@@ -9,6 +9,7 @@ import { programs, stories, events } from "@/lib/content";
 import { IMAGES } from "@/lib/images";
 import { getGalleryPreview } from "@/lib/gallery";
 import { getHeroSlides } from "@/lib/hero";
+import { siteConfig } from "@/lib/site-config";
 
 export default function HomePage() {
   const featuredPrograms = programs.slice(0, 4);
@@ -18,7 +19,7 @@ export default function HomePage() {
 
   return (
     <>
-      <HeroSlider slides={getHeroSlides()} />
+      <HeroSlider slides={getHeroSlides()} variant={siteConfig.heroStyle} />
 
       {/* Introduction */}
       <Section>
