@@ -39,7 +39,7 @@ export const programs: Program[] = [
     summary: "School fees, supplies and scholarships that keep girls learning.",
     description:
       "We cover tuition, uniforms, books and transport for girls at risk of dropping out, and award scholarships to high-achieving girls who want to continue to secondary school and beyond.",
-    impact: "3,200+ girls kept in school since 2018.",
+    impact: "124+ girls kept in school since 2018.",
   },
   {
     slug: "disaster-relief",
