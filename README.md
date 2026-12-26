@@ -46,6 +46,18 @@ Visit `http://localhost:3000`.
 Until `STRIPE_SECRET_KEY` is set, the Donate form will show a friendly
 "payments are not configured yet" message instead of erroring out.
 
+## Contact form (Formspree)
+
+1. Sign up at [formspree.io](https://formspree.io) and create a form. Set the
+   email address that should receive enquiries.
+2. Copy the form ID (the part after `/f/` in the endpoint URL).
+3. Add `NEXT_PUBLIC_FORMSPREE_FORM_ID=your_id` to `.env.local` and to your
+   host's environment variables, then rebuild/redeploy.
+4. In the Formspree form settings, add your live domain under allowed domains
+   if you want to block submissions from other sites.
+
+Until the ID is set, the form is hidden. The Contact page works without it.
+
 ## Editing content
 
 - **Contact details, WhatsApp number, social links** → `lib/site-config.ts`
