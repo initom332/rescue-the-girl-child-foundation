@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Section } from "@/components/Section";
 import { WhatsAppCTA, EmailCTA, DonateCTA } from "@/components/CTARow";
 import { siteConfig } from "@/lib/site-config";
+import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
   title: "Contact Us",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
 };
 
 export default function ContactPage() {
+  const formId = process.env.NEXT_PUBLIC_FORMSPREE_FORM_ID;
   return (
     <Section className="pt-12 pb-24">
       <div className="max-w-2xl mb-12">
@@ -18,8 +20,8 @@ export default function ContactPage() {
           Contact Us
         </h1>
         <p className="text-ink/70 leading-relaxed">
-          We don't use contact forms — reach us directly by WhatsApp, phone or
-          email, and a real person on our team will respond.
+          Reach us directly by WhatsApp, phone or email{formId ? ", or send a message below" : ""}.
+          A real person on our team will respond.
         </p>
       </div>
 
@@ -86,6 +88,16 @@ export default function ContactPage() {
           <p className="text-sm text-ink/60 mt-3">{siteConfig.address}</p>
         </div>
       </div>
+
+      {formId && (
+        <div className="max-w-2xl mx-auto mt-20">
+          <p className="eyebrow mb-3 text-center">Send A Message</p>
+          <h2 className="text-2xl md:text-3xl font-medium text-ink text-center mb-8">
+            We'd love to hear from you
+          </h2>
+          <ContactForm formId={formId} />
+        </div>
+      )}
     </Section>
   );
 }
