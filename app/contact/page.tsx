@@ -34,21 +34,20 @@ export default function ContactPage() {
             </div>
             <WhatsAppCTA label="Chat Now" className="!py-2.5 !px-5 text-sm" />
           </div>
-
-         <div className="card p-6">
-  <p className="eyebrow mb-3">Phone</p>
-  <div className="space-y-4">
-    <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
-      <p className="font-display text-lg text-ink">{siteConfig.phone}</p>
-      <a href={`tel:${siteConfig.phoneTel}`} className="btn btn-outline !py-2.5 !px-5 text-sm">
-        Call Us
-      </a>
-    </div>
-    <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
-      <p className="font-display text-lg text-ink">{siteConfig.phone2}</p>
-      <a href={`tel:${siteConfig.phone2Tel}`} className="btn btn-outline !py-2.5 !px-5 text-sm">
-        Call Us
-      </a>
+          <div className="card p-6">
+          <p className="eyebrow mb-3">Phone</p>
+            <div className="space-y-4">
+                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                        <p className="font-display text-lg text-ink">{siteConfig.phone}</p>
+                          <a href={`tel:${siteConfig.phoneTel}`} className="btn btn-outline !py-2.5 !px-5 text-sm">
+                              Call Us
+                          </a>
+                </div>
+              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <p className="font-display text-lg text-ink">{siteConfig.phone2}</p>
+          <a href={`tel:${siteConfig.phone2Tel}`} className="btn btn-outline !py-2.5 !px-5 text-sm">
+              Call Us
+          </a>
     </div>
   </div>
 </div>
