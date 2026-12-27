@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { siteConfig } from "@/lib/site-config";
 import { Section, SectionHeading } from "@/components/Section";
 import Visual from "@/components/Visual";
 import { WhatsAppCTA, EmailCTA } from "@/components/CTARow";
@@ -11,6 +13,9 @@ export const metadata: Metadata = {
 };
 
 export default function EventsPage() {
+  // Campaigns are switched off for now: see showCampaigns in lib/site-config.ts
+  if (!siteConfig.showCampaigns) notFound();
+
   const upcoming = events.filter((e) => e.type === "upcoming");
   const past = events.filter((e) => e.type === "past");
 
