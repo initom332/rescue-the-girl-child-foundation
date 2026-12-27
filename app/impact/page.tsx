@@ -22,9 +22,9 @@ const milestones = [
 ];
 
 const programReach = [
-  { label: "Food & Medical Supplies", value: 5000 },
-  { label: "Clean Water & Sanitation", value: 2200 },
-  { label: "Educational Support & Scholarships", value: 3200 },
+  { label: "Food & Medical Supplies", value: 1200 },
+  { label: "Clean Water & Sanitation", value: 800 },
+  { label: "Educational Support & Scholarships", value: 950 },
   { label: "Disaster Relief", value: 1200 },
 ];
 
