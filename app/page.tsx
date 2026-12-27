@@ -99,7 +99,7 @@ export default function HomePage() {
           <StatCounter value={32} suffix="+" label="Girls In School" onDark />
           <StatCounter value={43} label="Girls In Safe Care" onDark />
           <StatCounter value={47} label="Micro-Businesses Launched" onDark />
-          <StatCounter value={12} label="Communities Reached" onDark />
+          <StatCounter value={17} label="Communities Reached" onDark />
         </div>
       </Section>
 
