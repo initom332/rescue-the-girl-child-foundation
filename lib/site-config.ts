@@ -4,6 +4,8 @@ export const siteConfig = {
   heroStyle: "glass" as "glass" | "split",
   // Campaigns / Events: set to true to bring back the /events page, its nav links and the home section
   showCampaigns: false,
+  // Formspree form ID for the Contact page form (the part after /f/ in the endpoint URL)
+  formspreeId: "xkjbkqda",
   tagline: "Save Her Today. Empower Her for Tomorrow.",
   whatsappNumber: "0803 378 5739",
   whatsappLink: "https://wa.me/2348033785739",
