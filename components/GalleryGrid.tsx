@@ -59,7 +59,7 @@ export default function GalleryGrid({ groups }: { groups: GalleryGroup[] }) {
                     <button
                       key={img.id}
                       onClick={() => setActiveIndex(start + i)}
-                      className="mb-4 block w-full break-inside-avoid text-left"
+                      className="mb-4 block w-full break-inside-avoid text-left transition-transform duration-300 hover:-translate-y-1 active:scale-[0.98]"
                       aria-label={`Open image: ${img.label}`}
                     >
                       <Photo

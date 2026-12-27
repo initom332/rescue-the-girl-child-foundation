@@ -46,7 +46,7 @@ export default function DonationForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="card p-6 md:p-8">
+    <form onSubmit={handleSubmit} className="card card-flat p-6 md:p-8">
       <div className="flex rounded-full bg-line/12 p-1 mb-8">
         {(["one-time", "monthly"] as const).map((f) => (
           <button

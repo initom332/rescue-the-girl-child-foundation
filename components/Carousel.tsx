@@ -16,7 +16,7 @@ export default function Carousel({
   const next = () => setIndex((i) => (i + 1) % items.length);
 
   return (
-    <div className="card p-8 md:p-10">
+    <div className="card card-flat p-8 md:p-10">
       <div className="grid md:grid-cols-[220px_1fr] gap-8 items-center">
         {item.src ? (
           <Photo src={item.src} alt={item.name} ratio="aspect-square" objectPosition="center 20%" />

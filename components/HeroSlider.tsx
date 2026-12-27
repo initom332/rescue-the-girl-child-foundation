@@ -100,7 +100,7 @@ function Dots({
           aria-label={`Show slide ${i + 1}`}
           aria-selected={i === index}
           onClick={() => onSelect(i)}
-          className={`h-2.5 rounded-full transition-all ${i === index ? `w-8 ${on}` : `w-2.5 ${off}`}`}
+          className={`h-2.5 rounded-full transition-all duration-300 hover:scale-125 active:scale-90 ${i === index ? `w-8 ${on}` : `w-2.5 ${off}`}`}
         />
       ))}
     </div>
@@ -119,7 +119,7 @@ function GlassHero({ slides }: { slides: string[] }) {
         <div className="absolute inset-0 bg-gradient-to-t from-[#0D1311]/50 via-transparent to-[#0D1311]/10" />
 
         <div className="absolute inset-0 flex items-end">
-          <div className="wrap w-full pb-6 sm:pb-8 md:pb-12">
+          <div className="wrap relative w-full pb-6 sm:pb-8 md:pb-12">
             <div className="flex flex-col lg:flex-row lg:items-end gap-4 lg:gap-6">
               {/* Dark frosted glass keeps the text readable on any photo */}
               <div
@@ -134,14 +134,19 @@ function GlassHero({ slides }: { slides: string[] }) {
               </div>
 
               <div className="flex flex-wrap items-center gap-x-5 gap-y-3 lg:pb-2">
-                <Link href="/programs" className="btn btn-light">
+                <Link href="/programs" className="btn btn-primary">
                   Explore Our Programs
                 </Link>
-                <Link href="/donate" className="btn btn-primary">
-                  Donate Now
-                </Link>
-                <Dots slides={slides} index={index} onSelect={setIndex} tone="light" />
+                {/* Phones and tablets: dots sit with the button */}
+                <div className="lg:hidden rounded-full bg-black/30 backdrop-blur-sm px-3 py-2">
+                  <Dots slides={slides} index={index} onSelect={setIndex} tone="light" />
+                </div>
               </div>
+            </div>
+
+            {/* Desktop: dots at the bottom-right, in line with the content edge */}
+            <div className="hidden lg:block absolute right-6 bottom-12 rounded-full bg-black/30 backdrop-blur-sm px-3.5 py-2.5">
+              <Dots slides={slides} index={index} onSelect={setIndex} tone="light" />
             </div>
           </div>
         </div>
@@ -171,9 +176,6 @@ function SplitHero({ slides }: { slides: string[] }) {
           <div className="flex flex-wrap gap-4 mt-8">
             <Link href="/programs" className="btn btn-primary">
               Explore Our Programs
-            </Link>
-            <Link href="/donate" className="btn btn-outline">
-              Donate Now
             </Link>
           </div>
 

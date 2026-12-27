@@ -74,15 +74,13 @@ export default function Header() {
   }, [open]);
 
   const linkClass = (href: string) =>
-    `py-1 transition-colors hover:text-accent ${
-      pathname === href ? "text-accent" : "text-ink"
-    }`;
+    `nav-link py-1 hover:text-accent ${pathname === href ? "text-accent" : "text-ink"}`;
 
   const toggle = (
     <button
       aria-label="Toggle day / night mode"
       onClick={toggleTheme}
-      className="h-9 w-9 rounded-full flex items-center justify-center text-ink hover:text-accent transition-colors"
+      className="icon-btn h-9 w-9 rounded-full flex items-center justify-center text-ink hover:text-accent"
     >
       {dark ? <SunIcon /> : <MoonIcon />}
     </button>
@@ -90,19 +88,30 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 bg-canvas/90 backdrop-blur-md border-b border-line/10">
-      <div className="wrap h-[68px] flex items-center justify-center">
-        {/* Desktop: one centered line */}
-        <div className="hidden lg:flex items-center justify-center gap-5 xl:gap-7 text-[13.5px] font-medium tracking-wide">
-          <Brand />
-          {LINKS.map((l) => (
-            <Link key={l.href} href={l.href} className={linkClass(l.href)}>
-              {l.label}
+      <div className="wrap h-[68px] flex items-center">
+        {/* Desktop: logo at the left edge, links + theme switch centred, Donate at the right edge */}
+        <div className="hidden lg:grid w-full grid-cols-[1fr_auto_1fr] items-center">
+          <div className="justify-self-start">
+            <Brand />
+          </div>
+          <nav className="flex items-center gap-5 xl:gap-7 text-[13.5px] font-medium tracking-wide" aria-label="Main">
+            {LINKS.map((l) => (
+              <Link
+                key={l.href}
+                href={l.href}
+                className={linkClass(l.href)}
+                aria-current={pathname === l.href ? "page" : undefined}
+              >
+                {l.label}
+              </Link>
+            ))}
+            {toggle}
+          </nav>
+          <div className="justify-self-end">
+            <Link href="/donate" className="btn btn-primary !py-2 !px-6 !text-[13px]">
+              Donate
             </Link>
-          ))}
-          <Link href="/donate" className="btn btn-primary !py-2 !px-5 !text-[13px]">
-            Donate
-          </Link>
-          {toggle}
+          </div>
         </div>
 
         {/* Mobile bar */}
@@ -111,7 +120,7 @@ export default function Header() {
           <div className="flex items-center gap-1">
             {toggle}
             <button
-              className="h-9 w-9 flex items-center justify-center text-ink"
+              className="icon-btn h-9 w-9 rounded-full flex items-center justify-center text-ink"
               aria-label={open ? "Close menu" : "Open menu"}
               aria-expanded={open}
               onClick={() => setOpen((o) => !o)}
