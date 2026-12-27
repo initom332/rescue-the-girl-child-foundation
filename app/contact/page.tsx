@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 };
 
 export default function ContactPage() {
-  const formId = process.env.NEXT_PUBLIC_FORMSPREE_FORM_ID;
+  const formId = process.env.NEXT_PUBLIC_FORMSPREE_FORM_ID || siteConfig.formspreeId;
   return (
     <Section className="pt-12 pb-24">
       <div className="max-w-2xl mb-12">
