@@ -97,7 +97,7 @@ export default function AboutPage() {
 
       <Section>
         <div className="max-w-3xl mx-auto">
-          <div className="card p-8 md:p-12">
+          <div className="card card-flat p-8 md:p-12">
             <p className="eyebrow mb-3">Founder's Message</p>
             <h2 className="text-2xl md:text-3xl font-medium text-ink mb-6">
               "Every girl I've met has the same spark. What differs is opportunity."

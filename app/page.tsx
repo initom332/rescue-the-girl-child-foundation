@@ -42,10 +42,9 @@ export default function HomePage() {
               their own future.
             </p>
             <div className="flex flex-wrap gap-4">
-              <Link href="/about" className="btn btn-outline">
+              <Link href="/about" className="btn btn-primary">
                 Our Story
               </Link>
-              <DonateCTA />
             </div>
           </div>
           <Photo
@@ -95,15 +94,10 @@ export default function HomePage() {
           onDark
         />
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-          <StatCounter value={175} suffix="+" label="Girls In School" onDark />
-          <StatCounter value={48} label="Girls In Safe Care" onDark />
-          <StatCounter value={41} label="Micro-Businesses Launched" onDark />
-          <StatCounter value={17} label="Communities Reached" onDark />
-        </div>
-        <div className="text-center mt-10">
-          <Link href="/impact" className="btn btn-light">
-            See Our Full Impact
-          </Link>
+          <StatCounter value={3200} suffix="+" label="Girls In School" onDark />
+          <StatCounter value={640} label="Girls In Safe Care" onDark />
+          <StatCounter value={410} label="Micro-Businesses Launched" onDark />
+          <StatCounter value={58} label="Communities Reached" onDark />
         </div>
       </Section>
 
@@ -116,7 +110,7 @@ export default function HomePage() {
         />
         <div className="grid md:grid-cols-3 gap-6">
           {featuredStories.map((s) => (
-            <div key={s.slug} className="card overflow-hidden">
+            <div key={s.slug} className="card card-outline overflow-hidden">
               {s.src ? (
                 <Photo src={s.src} alt={s.name} ratio="aspect-[4/3]" className="rounded-none" objectPosition="center 20%" />
               ) : (

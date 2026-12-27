@@ -20,7 +20,7 @@ export default function ContactPage() {
           Contact Us
         </h1>
         <p className="text-ink/70 leading-relaxed">
-          Reach us directly by WhatsApp, phone or email{formId ? ", or send a message below" : ""}.
+          Reach us directly by WhatsApp, phone or email, or send us a message below.
           A real person on our team will respond.
         </p>
       </div>
@@ -34,23 +34,16 @@ export default function ContactPage() {
             </div>
             <WhatsAppCTA label="Chat Now" className="!py-2.5 !px-5 text-sm" />
           </div>
-          <div className="card p-6">
-          <p className="eyebrow mb-3">Phone</p>
-            <div className="space-y-4">
-                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
-                        <p className="font-display text-lg text-ink">{siteConfig.phone}</p>
-                          <a href={`tel:${siteConfig.phoneTel}`} className="btn btn-outline !py-2.5 !px-5 text-sm">
-                              Call Us
-                          </a>
-                </div>
-              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
-          <p className="font-display text-lg text-ink">{siteConfig.phone2}</p>
-          <a href={`tel:${siteConfig.phone2Tel}`} className="btn btn-outline !py-2.5 !px-5 text-sm">
+
+          <div className="card p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div>
+              <p className="eyebrow mb-1">Phone</p>
+              <p className="font-display text-lg text-ink">{siteConfig.phone}</p>
+            </div>
+            <a href={`tel:${siteConfig.phoneTel}`} className="btn btn-outline !py-2.5 !px-5 text-sm">
               Call Us
-          </a>
-    </div>
-  </div>
-</div>
+            </a>
+          </div>
 
           <div className="card p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
             <div>
@@ -96,15 +89,13 @@ export default function ContactPage() {
         </div>
       </div>
 
-      {formId && (
-        <div className="max-w-2xl mx-auto mt-20">
-          <p className="eyebrow mb-3 text-center">Send A Message</p>
-          <h2 className="text-2xl md:text-3xl font-medium text-ink text-center mb-8">
-            We'd love to hear from you
-          </h2>
-          <ContactForm formId={formId} />
-        </div>
-      )}
+      <div className="max-w-2xl mx-auto mt-20">
+        <p className="eyebrow mb-3 text-center">Send A Message</p>
+        <h2 className="text-2xl md:text-3xl font-medium text-ink text-center mb-8">
+          Sponsor a girl, or ask for help
+        </h2>
+        <ContactForm formId={formId} />
+      </div>
     </Section>
   );
 }
