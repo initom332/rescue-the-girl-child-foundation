@@ -48,10 +48,10 @@ export default function ImpactPage() {
       <Section className="bg-ink text-canvas">
         <SectionHeading eyebrow="Since 2016" title="Girls Supported & Communities Reached" onDark />
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-          <StatCounter value={3200} suffix="+" label="Girls In School" onDark />
-          <StatCounter value={640} label="Girls In Safe Care" onDark />
-          <StatCounter value={58} label="Communities Reached" onDark />
-          <StatCounter value={140} suffix="+" label="Staff & Volunteers" onDark />
+          <StatCounter value={32} suffix="+" label="Girls In School" onDark />
+          <StatCounter value={43} label="Girls In Safe Care" onDark />
+          <StatCounter value={17} label="Communities Reached" onDark />
+          <StatCounter value={13} suffix="+" label="Staff & Volunteers" onDark />
         </div>
       </Section>
 
