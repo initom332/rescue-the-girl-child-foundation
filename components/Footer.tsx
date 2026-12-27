@@ -3,7 +3,7 @@ import Image from "next/image";
 import { IMAGES } from "@/lib/images";
 import { siteConfig, whatsappLink, mailtoLink } from "@/lib/site-config";
 
-const LINKS = [
+const ALL_LINKS = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
   { href: "/programs", label: "Programs" },
@@ -14,6 +14,8 @@ const LINKS = [
   { href: "/contact", label: "Contact" },
   { href: "/donate", label: "Donate" },
 ];
+
+const LINKS = ALL_LINKS.filter((l) => l.href !== "/events" || siteConfig.showCampaigns);
 
 export default function Footer() {
   return (

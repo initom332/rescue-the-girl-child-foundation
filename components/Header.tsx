@@ -5,8 +5,9 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { IMAGES } from "@/lib/images";
+import { siteConfig } from "@/lib/site-config";
 
-const LINKS = [
+const ALL_LINKS = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
   { href: "/programs", label: "Programs" },
@@ -16,6 +17,8 @@ const LINKS = [
   { href: "/gallery", label: "Gallery" },
   { href: "/contact", label: "Contact" },
 ];
+
+const LINKS = ALL_LINKS.filter((l) => l.href !== "/events" || siteConfig.showCampaigns);
 
 function SunIcon() {
   return (
