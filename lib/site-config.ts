@@ -2,16 +2,16 @@ export const siteConfig = {
   name: "Rescue The Girl Child Foundation",
   // Home page hero layout: "glass" (full photo + frosted text card) or "split" (text left, photos right)
   heroStyle: "glass" as "glass" | "split",
+  // Campaigns / Events: set to true to bring back the /events page, its nav links and the home section
+  showCampaigns: false,
   tagline: "Save Her Today. Empower Her for Tomorrow.",
   whatsappNumber: "0803 378 5739",
   whatsappLink: "https://wa.me/2348033785739",
   phone: "0803 378 5739", // shown on the site
-  phoneTel: "0803 391 3142", // used for tap-to-call links
-  phone2: "0803 391 3142",        // second number as shown on the site
-  phone2Tel: "+2348033913142",    // same number in international format, no spaces
-  
-  email: "rescuethegirlchildfoundation@gmail.com",
-  address: "Precious Academy,New Abuja, Dadin Kowa, Jos, Plateau State",
+  phoneTel: "+2348033785739", // used for tap-to-call links
+  email: "hello@rescuethegirlchild.org",
+  donateEmail: "give@rescuethegirlchild.org",
+  address: "New Abuja, behind Precious Academy, Dadin Kowa, Jos, Plateau State",
   mapsQuery: "Precious+Academy+Dadin+Kowa+Jos+Plateau+State+Nigeria",
   social: {
     instagram: "https://instagram.com/rescuethegirlchild",
