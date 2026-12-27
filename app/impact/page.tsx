@@ -14,11 +14,11 @@ export const metadata: Metadata = {
 };
 
 const milestones = [
-  { year: "2018", title: "120 girls, one community", text: "Our pilot education program launched in a single community, laying the foundation for everything to come." },
-  { year: "2020", title: "Disaster Relief team formed", text: "Our first emergency response delivered shelter, food and protection support to displaced families." },
-  { year: "2022", title: "10 communities reached", text: "Programs expanded into nine additional communities, tripling the number of girls supported annually." },
-  { year: "2024", title: "3,000+ girls in school", text: "Cumulative enrollment support crossed 3,000 girls kept in or returned to school." },
-  { year: "2026", title: "58 communities and growing", text: "Our programs now operate across 58 communities in three regions." },
+  { year: "2018", title: "12 girls, one community", text: "Our education support schemes  lays the foundation for everything to come." },
+  { year: "2020", title: "Disaster Relief team formed", text: "Our team delivered food and protection support to displaced families." },
+  { year: "2022", title: "8 communities reached", text: "Programs expanded into nine additional communities." },
+  { year: "2024", title: "10+ girls in school", text: "Family growth, more girls kept in or returned to school." },
+  { year: "2026", title: "17 communities and growing", text: "Our programs now operate across 17 communities in three regions." },
 ];
 
 const programReach = [
