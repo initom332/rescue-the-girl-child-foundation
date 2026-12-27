@@ -14,10 +14,10 @@ export const metadata: Metadata = {
 };
 
 const milestones = [
-  { year: "2018", title: "12 girls, one community", text: "Our education support schemes  lays the foundation for everything to come." },
-  { year: "2020", title: "Disaster Relief team formed", text: "Our team delivered food and protection support to displaced families." },
-  { year: "2022", title: "8 communities reached", text: "Programs expanded into nine additional communities." },
-  { year: "2024", title: "10+ girls in school", text: "Family growth, more girls kept in or returned to school." },
+  { year: "2024", title: "12 girls, one community", text: "Our education support schemes  lays the foundation for everything to come." },
+  { year: "2024", title: "Disaster Relief team formed", text: "Our team delivered food and protection support to displaced families." },
+  { year: "2025", title: "8 communities reached", text: "Programs expanded into nine additional communities." },
+  { year: "2025", title: "10+ girls in school", text: "Family growth, more girls kept in or returned to school." },
   { year: "2026", title: "17 communities and growing", text: "Our programs now operate across 17 communities in three regions." },
 ];
 
@@ -46,7 +46,7 @@ export default function ImpactPage() {
       </Section>
 
       <Section className="bg-ink text-canvas">
-        <SectionHeading eyebrow="Since 2016" title="Girls Supported & Communities Reached" onDark />
+        <SectionHeading eyebrow="Early 2024" title="Girls Supported & Communities Reached" onDark />
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
           <StatCounter value={32} suffix="+" label="Girls In School" onDark />
           <StatCounter value={43} label="Girls In Safe Care" onDark />
