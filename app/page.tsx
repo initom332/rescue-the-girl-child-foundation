@@ -14,7 +14,9 @@ import { siteConfig } from "@/lib/site-config";
 export default function HomePage() {
   const featuredPrograms = programs.slice(0, 4);
   const featuredStories = stories.slice(0, 3);
-  const upcomingEvents = events.filter((e) => e.type === "upcoming").slice(0, 3);
+  const upcomingEvents = siteConfig.showCampaigns
+    ? events.filter((e) => e.type === "upcoming").slice(0, 3)
+    : [];
   const previewGallery = getGalleryPreview(6);
 
   return (
@@ -80,7 +82,7 @@ export default function HomePage() {
           ))}
         </div>
         <div className="text-center mt-10">
-          <Link href="/programs" className="btn btn-outline">
+          <Link href="/programs" className="btn btn-primary">
             View All Programs
           </Link>
         </div>
@@ -127,7 +129,7 @@ export default function HomePage() {
           ))}
         </div>
         <div className="text-center mt-10">
-          <Link href="/stories" className="btn btn-outline">
+          <Link href="/stories" className="btn btn-primary">
             Read More Stories
           </Link>
         </div>
@@ -149,40 +151,42 @@ export default function HomePage() {
             ))}
           </div>
           <div className="text-center mt-10">
-            <Link href="/gallery" className="btn btn-outline">
+            <Link href="/gallery" className="btn btn-primary">
               View Full Gallery
             </Link>
           </div>
         </Section>
       )}
 
-      {/* Upcoming Events Preview */}
-      <Section>
-        <SectionHeading
-          eyebrow="Get Involved"
-          title="Upcoming Events"
-          description="Join us in person or support remotely — every event moves our mission forward."
-        />
-        <div className="grid md:grid-cols-3 gap-6">
-          {upcomingEvents.map((e) => (
-            <div key={e.slug} className="card overflow-hidden">
-              <Visual seed={e.seed} label={e.title} ratio="aspect-[4/3]" className="rounded-none" />
-              <div className="p-6">
-                <p className="eyebrow mb-2">{e.date}</p>
-                <h3 className="font-display text-lg font-semibold text-ink mb-2">
-                  {e.title}
-                </h3>
-                <p className="text-sm text-ink/65">{e.location}</p>
+      {/* Upcoming Events Preview: hidden while siteConfig.showCampaigns is false */}
+      {siteConfig.showCampaigns && (
+        <Section>
+          <SectionHeading
+            eyebrow="Get Involved"
+            title="Upcoming Events"
+            description="Join us in person or support remotely — every event moves our mission forward."
+          />
+          <div className="grid md:grid-cols-3 gap-6">
+            {upcomingEvents.map((e) => (
+              <div key={e.slug} className="card overflow-hidden">
+                <Visual seed={e.seed} label={e.title} ratio="aspect-[4/3]" className="rounded-none" />
+                <div className="p-6">
+                  <p className="eyebrow mb-2">{e.date}</p>
+                  <h3 className="font-display text-lg font-semibold text-ink mb-2">
+                    {e.title}
+                  </h3>
+                  <p className="text-sm text-ink/65">{e.location}</p>
+                </div>
               </div>
-            </div>
-          ))}
-        </div>
-        <div className="text-center mt-10">
-          <Link href="/events" className="btn btn-outline">
-            See All Events & Campaigns
-          </Link>
-        </div>
-      </Section>
+            ))}
+          </div>
+          <div className="text-center mt-10">
+            <Link href="/events" className="btn btn-outline">
+              See All Events & Campaigns
+            </Link>
+          </div>
+        </Section>
+      )}
 
       {/* Contact CTA */}
       <Section className="bg-accent2/10">
