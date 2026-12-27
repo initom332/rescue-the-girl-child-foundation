@@ -4,8 +4,11 @@ import crypto from "crypto";
 import { programs } from "./content";
 
 /**
- * Gallery = every image found in public/images/gallery/<program-slug>/.
- * Drop photos into those folders and rebuild — nothing else to edit.
+ * Gallery = every image found in public/images/gallery/<folder>/.
+ * The four program folders always appear (in the order of lib/content.ts).
+ * Any other folder you create there (e.g. "outreach") is picked up
+ * automatically, named after the folder, and listed after the programs.
+ * Drop photos in and rebuild — nothing else to edit.
  *
  * Only photos placed in those folders are shown, and all of them are shown.
  * The one exception: the exact same file placed in two gallery folders is
@@ -33,14 +36,40 @@ function prettify(filename: string) {
   return base ? base.charAt(0).toUpperCase() + base.slice(1) : "";
 }
 
+function folderTitle(folder: string) {
+  return folder
+    .replace(/[-_]+/g, " ")
+    .trim()
+    .replace(/\b\w/g, (c) => c.toUpperCase());
+}
+
+/** Program folders first, then any extra folders found in the gallery directory. */
+function getFolders(): { dir: string; slug: string; name: string; always: boolean }[] {
+  const base = path.join(ROOT, "gallery");
+  const known = new Set(programs.map((p) => p.slug));
+  const extra = (fs.existsSync(base) ? fs.readdirSync(base, { withFileTypes: true }) : [])
+    .filter((e) => e.isDirectory() && !e.name.startsWith(".") && !known.has(e.name))
+    .map((e) => e.name)
+    .sort(collator.compare);
+  return [
+    ...programs.map((p) => ({ dir: p.slug, slug: p.slug, name: p.name, always: true })),
+    ...extra.map((f) => ({
+      dir: f,
+      slug: f.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || f,
+      name: folderTitle(f),
+      always: false,
+    })),
+  ];
+}
+
 let cache: GalleryGroup[] | null = null;
 
 export function getGalleryGroups(): GalleryGroup[] {
   if (cache && process.env.NODE_ENV === "production") return cache;
 
   const seen = new Set<string>();
-  const groups = programs.map((p) => {
-    const dir = path.join(ROOT, "gallery", p.slug);
+  const groups = getFolders().map((p) => {
+    const dir = path.join(ROOT, "gallery", p.dir);
     let captions: Record<string, string> = {};
     try {
       captions = JSON.parse(fs.readFileSync(path.join(dir, "captions.json"), "utf8"));
@@ -56,14 +85,17 @@ export function getGalleryGroups(): GalleryGroup[] {
         return true;
       })
       .map((f) => ({
-        id: `${p.slug}/${f}`,
-        src: `/images/gallery/${p.slug}/${encodeURIComponent(f)}`,
+        id: `${p.dir}/${f}`,
+        src: `/images/gallery/${encodeURIComponent(p.dir)}/${encodeURIComponent(f)}`,
         label: captions[f] || prettify(f) || `${p.name} photo`,
         program: p.name,
       }));
 
-    return { slug: p.slug, name: p.name, images };
-  });
+    return { slug: p.slug, name: p.name, images, always: p.always };
+  })
+    // extra folders only appear once they contain photos
+    .filter((g) => g.always || g.images.length > 0)
+    .map(({ always, ...g }) => g);
 
   cache = groups;
   return groups;
