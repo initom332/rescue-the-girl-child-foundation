@@ -23,17 +23,17 @@ const values = [
 
 const timeline = [
   { year: "2016", title: "A conversation that started it all", text: "Our founder met three girls pulled from school to be married. The Foundation was registered later that year." },
-  { year: "2018", title: "First education program launched", text: "120 girls received tuition support and school supplies in our pilot community." },
-  { year: "2020", title: "Disaster Relief response launched", text: "We formed our first emergency response team, delivering shelter, food and child-protection support when crisis strikes." },
-  { year: "2022", title: "Clean Water & Sanitation expands", text: "New water points and private sanitation facilities reached more partner schools and villages." },
-  { year: "2025", title: "58 communities and counting", text: "Our programs now operate across 58 communities, supporting thousands of girls each year." },
+  { year: "2018", title: "First education program launched", text: "5 girls received tuition support and school supplies in our pilot community." },
+  { year: "2020", title: "Disaster Relief response launched", text: "We formed our first emergency response team, delivering shelter support, food and child-protection support when crisis strikes." },
+  { year: "2022", title: "Clean Water & Sanitation expands", text: "New water points and private sanitation facilities from patners to schools and villages." },
+  { year: "2025", title: "13 communities and counting", text: "Our programs now operate across 13 communities, supporting more girls each year." },
 ];
 
 const highlights = [
   { label: "Registered non-profit", value: "Since 2016" },
   { label: "Programs delivered", value: "4 core programs" },
-  { label: "Communities reached", value: "58" },
-  { label: "Local staff & volunteers", value: "140+" },
+  { label: "Communities reached", value: "17" },
+  { label: "Local staff & volunteers", value: "13+" },
 ];
 
 export default function AboutPage() {
