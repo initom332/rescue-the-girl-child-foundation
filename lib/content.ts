@@ -29,7 +29,7 @@ export const programs: Program[] = [
     summary: "Safe water points and private sanitation facilities in schools and communities.",
     description:
       "We build and maintain clean water points and private sanitation facilities in partner schools and villages, removing a major barrier that keeps girls home and exposes families to preventable illness.",
-    impact: "12 schools and communities equipped with safe water.",
+    impact: "17 and communities and counting.",
   },
   {
     slug: "educational-support-scholarships",
@@ -39,7 +39,7 @@ export const programs: Program[] = [
     summary: "School fees, supplies and scholarships that keep girls learning.",
     description:
       "We cover tuition, uniforms, books and transport for girls at risk of dropping out, and award scholarships to high-achieving girls who want to continue to secondary school and beyond.",
-    impact: "27+ girls kept in school since 2018.",
+    impact: "27+ girls kept in school since 2025.",
   },
   {
     slug: "disaster-relief",
@@ -48,7 +48,7 @@ export const programs: Program[] = [
     src: IMAGES.programs["disaster-relief"],
     summary: "Emergency shelter, food and protection when crisis strikes.",
     description:
-      "When floods, conflict or other emergencies displace families, our response teams deliver emergency shelter, food, clean water and child-protection support, with special attention to the safety of girls.",
+      "When conflict or other emergencies displace families, our response teams deliver emergency shelter, food, clean water and child-protection support, with special attention to the safety of girls.",
     impact: "Rapid response to every emergency in our partner communities.",
   },
 ];
@@ -121,50 +121,40 @@ export type EventItem = {
 
 export const events: EventItem[] = [
   {
-    slug: "back-to-school-drive-2026",
+    slug: "back-to-school-drive-2027",
     title: "Back-to-School Supplies Drive",
     seed: 0,
-    date: "September 12, 2026",
+    date: "September 12, 2027",
     location: "Dadin Kowa Community Hall, Jos",
     description:
       "Join us as we distribute school supplies and uniforms to 107 girls ahead of the new academic term.",
     type: "upcoming",
   },
   {
-    slug: "girls-health-fair-2026",
+    slug: "girls-health-fair-2027",
     title: "Girls' Health & Wellness Fair",
     seed: 1,
-    date: "October 3, 2026",
+    date: "October 3, 2027",
     location: "Ijesa Primary Health Centre",
     description:
       "Free health screenings, nutrition counseling and reproductive health education for girls and their guardians.",
     type: "upcoming",
   },
   {
-    slug: "gala-dinner-2026",
+    slug: "gala-dinner-2027",
     title: "Rescue The Girl Child Annual Gala",
     seed: 2,
-    date: "November 21, 2026",
+    date: "November 21, 2027",
     location: "Jos, Plateau State (venue to be announced)",
     description:
       "An evening of storytelling, performances and fundraising to support our 2027 programs.",
     type: "upcoming",
   },
   {
-    slug: "mentor-graduation-2025",
-    title: "Mentorship Program Graduation",
-    seed: 3,
-    date: "December 2025",
-    location: "Foundation Headquarters",
-    description:
-      "We celebrated 18 girls who completed a full year of one-on-one mentorship.",
-    type: "past",
-  },
-  {
-    slug: "vocational-showcase-2025",
+    slug: "vocational-showcase-2027",
     title: "Vocational Skills Showcase",
     seed: 4,
-    date: "August 2025",
+    date: "August 2027",
     location: "Dadin Kowa Community Hall, Jos",
     description:
       "Graduates of our tailoring and digital skills cohorts displayed their work to local buyers and press.",
