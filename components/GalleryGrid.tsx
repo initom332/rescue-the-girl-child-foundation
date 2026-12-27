@@ -22,8 +22,6 @@ export default function GalleryGrid({ groups }: { groups: GalleryGroup[] }) {
     setActiveIndex(null);
   };
 
-  let offset = 0;
-
   return (
     <div>
       <div className="flex flex-wrap gap-2 mb-10">
@@ -42,39 +40,30 @@ export default function GalleryGrid({ groups }: { groups: GalleryGroup[] }) {
         <p className="text-ink/60 py-16 text-center">Photos will appear here soon.</p>
       )}
 
-      {total > 0 &&
-        visible.map((g) => {
-          const start = offset;
-          offset += g.images.length;
-          return (
-            <section key={g.slug} className="mb-14" aria-labelledby={`g-${g.slug}`}>
-              <h2 id={`g-${g.slug}`} className="font-display text-xl md:text-2xl font-medium text-ink mb-5">
-                {g.name}
-              </h2>
-              {g.images.length === 0 ? (
-                <p className="text-sm text-ink/50">No photos in this program yet.</p>
-              ) : (
-                <div className="columns-2 md:columns-3 gap-4">
-                  {g.images.map((img, i) => (
-                    <button
-                      key={img.id}
-                      onClick={() => setActiveIndex(start + i)}
-                      className="mb-4 block w-full break-inside-avoid text-left transition-transform duration-300 hover:-translate-y-1 active:scale-[0.98]"
-                      aria-label={`Open image: ${img.label}`}
-                    >
-                      <Photo
-                        src={img.src}
-                        alt={img.label}
-                        ratio={i % 3 === 0 ? "aspect-[3/4]" : "aspect-square"}
-                        className="hover:opacity-90 transition-opacity"
-                      />
-                    </button>
-                  ))}
-                </div>
-              )}
-            </section>
-          );
-        })}
+      {total > 0 && flat.length === 0 && (
+        <p className="text-ink/60 py-16 text-center">No photos in this category yet.</p>
+      )}
+
+      {/* One continuous grid: "All" lists every photo (grouped by program order), a filter lists just its own */}
+      {flat.length > 0 && (
+        <div className="columns-2 md:columns-3 gap-4">
+          {flat.map((img, i) => (
+            <button
+              key={img.id}
+              onClick={() => setActiveIndex(i)}
+              className="mb-4 block w-full break-inside-avoid text-left transition-transform duration-300 hover:-translate-y-1 active:scale-[0.98]"
+              aria-label={`Open image: ${img.label}`}
+            >
+              <Photo
+                src={img.src}
+                alt={img.label}
+                ratio={i % 3 === 0 ? "aspect-[3/4]" : "aspect-square"}
+                className="hover:opacity-90 transition-opacity"
+              />
+            </button>
+          ))}
+        </div>
+      )}
 
       {active && (
         <div
