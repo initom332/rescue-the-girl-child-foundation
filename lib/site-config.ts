@@ -15,7 +15,7 @@ export const siteConfig = {
   phone2Tel: "+234 803 391 3142" ,
   email: "rescuethegirlchildfoundation@gmail.com",
   donateEmail: "rescuethegirlchildfoundation@gmail.com",
-  address: "New Abuja, behind Precious Academy, Dadin Kowa, Jos, Plateau State",
+  address: " Dadin Kowa,New Abuja, Jos, Plateau State",
   mapsQuery: "Precious+Academy+Dadin+Kowa+Jos+Plateau+State+Nigeria",
   social: {
     instagram: "https://instagram.com/rescuethegirlchild",
