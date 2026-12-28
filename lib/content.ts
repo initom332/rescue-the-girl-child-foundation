@@ -101,7 +101,7 @@ export const stories: Story[] = [
     slug: "community-well",
     name: "bassa Community",
     seed: 1,
-    src: IMAGES.stories"community-well",
+    src: IMAGES.stories.communitywell,
     quote:
       "Girls used to miss a week of school every month. Since the new water point, attendance has never been higher.",
     summary:
