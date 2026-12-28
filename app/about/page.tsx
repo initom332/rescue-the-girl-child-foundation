@@ -33,7 +33,7 @@ const highlights = [
   { label: "Registered non-profit", value: "Early 2024" },
   { label: "Programs delivered", value: "4 core programs" },
   { label: "Communities reached", value: "17" },
-  { label: "Local staff & volunteers", value: "13+" },
+  { label: "Local staff & volunteers", value: "28+" },
 ];
 
 export default function AboutPage() {
