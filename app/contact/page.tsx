@@ -34,6 +34,19 @@ export default function ContactPage() {
             </div>
             <WhatsAppCTA label="Chat Now" className="!py-2.5 !px-5 text-sm" />
           </div>
+          <div className="card p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+  <div>
+    <p className="eyebrow mb-1">WhatsApp</p>
+    <p className="font-display text-lg text-ink">{siteConfig.whatsapp2Number}</p>
+  </div>
+  <a
+    href={`${siteConfig.whatsapp2Link}?text=${encodeURIComponent("Hello, I'd like to know more.")}`}
+    target="_blank"
+    className="btn btn-outline !py-2.5 !px-5 text-sm"
+  >
+    Chat Now
+  </a>
+</div>
 
           <div className="card p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
                <div className="card p-6">
