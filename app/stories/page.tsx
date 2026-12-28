@@ -18,15 +18,13 @@ const communityProjects = [
     title: "Bassa Community Water Point",
     text: "A joint effort with local leaders brought clean water and private sanitation to Ijesa Girls' School, cutting monthly absenteeism in half.",
     seed: 1,
-    images: ["/images/cards/projects/water-point", "/images/cards/stories/communitywell"],
+    images: "/images/cards/projects/water-point", 
   },
   {
     title: "Mentor Circles Network",
     text: "17 women volunteers now mentor girls across 8 communities, meeting weekly to track progress and offer guidance.",
      seed: 4,
-    images: ["/images/cards/projects/mentor-circles"],
-    title: "Mentor Circles Network",
-    text: "...your text...",
+    images: "/images/cards/projects/mentor-circles",
   },
 ];
 
