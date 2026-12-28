@@ -66,7 +66,7 @@ export type Story = {
 export const stories: Story[] = [
   {
     slug: "amara",
-    name: "Amara, 16",
+    name: "Amara, 10",
     seed: 2,
     src: IMAGES.stories.amara,
     quote:
@@ -77,7 +77,7 @@ export const stories: Story[] = [
   },
   {
     slug: "blessing",
-    name: "Blessing, 19",
+    name: "Blessing, 14",
     seed: 3,
     src: IMAGES.stories.blessing,
     quote:
@@ -88,7 +88,7 @@ export const stories: Story[] = [
   },
   {
     slug: "faith",
-    name: "Faith, 14",
+    name: "Faith, 15",
     seed: 0,
     src: IMAGES.stories.faith,
     quote:
@@ -101,6 +101,7 @@ export const stories: Story[] = [
     slug: "community-well",
     name: "bassa Community",
     seed: 1,
+    src: IMAGES.stories"community-well",
     quote:
       "Girls used to miss a week of school every month. Since the new water point, attendance has never been higher.",
     summary:
