@@ -9,6 +9,8 @@ export const siteConfig = {
   tagline: "Save Her Today. Empower Her for Tomorrow.",
   whatsappNumber: "0803 378 5739",
   whatsappLink: "https://wa.me/2348033785739",
+  whatsapp2Number: "0803 391 3142",              // how it appears on the site
+  whatsapp2Link: "https://wa.me/234803 391 3142",  // the chat link
   phone: "0803 378 5739", // shown on the site
   phoneTel: "+2348033785739", // used for tap-to-call links
   phone2: "0803 391 3142",        // second number as shown on the site
