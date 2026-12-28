@@ -99,7 +99,7 @@ export const stories: Story[] = [
   },
   {
     slug: "community-well",
-    name: "Ijesa Community",
+    name: "bassa Community",
     seed: 1,
     quote:
       "Girls used to miss a week of school every month. Since the new water point, attendance has never been higher.",
