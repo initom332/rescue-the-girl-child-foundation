@@ -11,7 +11,7 @@ export const IMAGES = {
   // public/images/backgrounds/hero/ is used automatically (see lib/hero.ts).
 
   // Large section backgrounds
-  aboutStory: "/images/backgrounds/sections/about-story.jpg",
+  aboutStory: "/images/backgrounds/sections/aboutstory.jpg",
   donationSuccess: "/images/backgrounds/sections/donation-success.jpg",
 
   // Card images
@@ -27,7 +27,7 @@ export const IMAGES = {
     amara: "/images/cards/stories/amara.jpg",
     blessing: "/images/cards/stories/blessing.jpg",
     faith: "/images/cards/stories/faith.png",
-    communitywell: "/images/cards/projects/water-point.jpg",
+    communitywell: "/images/cards/projects/waterpoint.jpg",
   },
 
   // Portraits (not currently shown on any page)
