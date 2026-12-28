@@ -27,7 +27,7 @@ export const IMAGES = {
     amara: "/images/cards/stories/amara.jpg",
     blessing: "/images/cards/stories/blessing.jpg",
     faith: "/images/cards/stories/faith.png",
-    "community-well": "/images/cards/stories/community-well.jpg",
+    communitywell: "/images/cards/stories/communitywell.jpg",
   },
 
   // Portraits (not currently shown on any page)
