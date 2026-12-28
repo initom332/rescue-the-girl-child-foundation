@@ -5,6 +5,7 @@ import Photo from "@/components/Photo";
 import Carousel from "@/components/Carousel";
 import { BigCTASection } from "@/components/CTARow";
 import { stories } from "@/lib/content";
+import { findImage } from "@/lib/imageExists";
 
 export const metadata: Metadata = {
   title: "Success Stories",
@@ -14,14 +15,18 @@ export const metadata: Metadata = {
 
 const communityProjects = [
   {
-    seed: 1,
-    title: "Ijesa Community Water Point",
+    title: "Bassa Community Water Point",
     text: "A joint effort with local leaders brought clean water and private sanitation to Ijesa Girls' School, cutting monthly absenteeism in half.",
+    seed: 1,
+    images: ["/images/cards/projects/water-point", "/images/cards/stories/communitywell"],
   },
   {
-    seed: 4,
     title: "Mentor Circles Network",
-    text: "180 women volunteers now mentor girls across 12 communities, meeting weekly to track progress and offer guidance.",
+    text: "17 women volunteers now mentor girls across 8 communities, meeting weekly to track progress and offer guidance.",
+     seed: 4,
+    images: ["/images/cards/projects/mentor-circles"],
+    title: "Mentor Circles Network",
+    text: "...your text...",
   },
 ];
 
@@ -93,17 +98,22 @@ export default function StoriesPage() {
           description="Impact reaches beyond individual girls — into the communities that surround them."
         />
         <div className="grid md:grid-cols-2 gap-8">
-          {communityProjects.map((p) => (
-            <div key={p.title} className="card overflow-hidden">
-              <Visual seed={p.seed} label={p.title} ratio="aspect-[16/9]" className="rounded-none" />
-              <div className="p-6">
-                <h3 className="font-display text-lg font-semibold text-ink mb-2">
-                  {p.title}
-                </h3>
-                <p className="text-sm text-ink/65 leading-relaxed">{p.text}</p>
-              </div>
-            </div>
-          ))}
+{communityProjects.map((p) => {
+  const photo = findImage(...p.images);
+  return (
+    <div key={p.title} className="card overflow-hidden">
+      {photo ? (
+        <Photo src={photo} alt={p.title} ratio="aspect-[16/9]" className="rounded-none" />
+      ) : (
+        <Visual seed={p.seed} label={p.title} ratio="aspect-[16/9]" className="rounded-none" />
+      )}
+      <div className="p-6">
+        <h3 className="font-display text-lg font-semibold text-ink mb-2">{p.title}</h3>
+        <p className="text-sm text-ink/65 leading-relaxed">{p.text}</p>
+      </div>
+    </div>
+  );
+})}
         </div>
       </Section>
 
